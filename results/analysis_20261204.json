@@ -1,27 +1,22 @@
 {
-  "mean_flow": 11575.083519761372,
+  "mean_flow": 11510.251844949684,
   "median_flow": 10200.0,
-  "std_flow": 9036.542778762801,
-  "min_flow": 57.6,
+  "std_flow": 9058.151206185274,
+  "min_flow": 55.4,
   "max_flow": 33000.0,
-  "total_records": 2682,
-  "percentile_25": 8160.0,
+  "total_records": 2683,
+  "percentile_25": 8080.0,
   "percentile_75": 16100.0,
   "percentile_90": 25400.0,
   "trend": {
-    "slope": -0.009961581887326593,
+    "slope": -0.01570264402826927,
     "direction": "decreasing",
-    "r_squared": 0.03689090580954654,
-    "p_value": 1.0602087104257318e-23
+    "r_squared": 0.09129723244909912,
+    "p_value": 9.341504272998669e-58
   },
-  "trend_slope": -0.009961581887326593,
+  "trend_slope": -0.01570264402826927,
   "trend_direction": "decreasing",
   "anomalies": [
-    {
-      "dateTime": "2026-11-29 07:00:00",
-      "discharge_cfs": 28100.0,
-      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
-    },
     {
       "dateTime": "2026-11-29 07:05:00",
       "discharge_cfs": 28200.0,
@@ -991,35 +986,20 @@
       "dateTime": "2026-11-29 23:10:00",
       "discharge_cfs": 28200.0,
       "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
-    },
-    {
-      "dateTime": "2026-11-29 23:15:00",
-      "discharge_cfs": 28100.0,
-      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
-    },
-    {
-      "dateTime": "2026-11-29 23:20:00",
-      "discharge_cfs": 28100.0,
-      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
-    },
-    {
-      "dateTime": "2026-11-29 23:25:00",
-      "discharge_cfs": 28100.0,
-      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     }
   ],
-  "anomaly_count": 198,
+  "anomaly_count": 194,
   "flow_status": {
     "status": "Normal",
-    "latest_flow": 8420.0,
-    "percentile": 26.39821029082774
+    "latest_flow": 8160.0,
+    "percentile": 27.916511367871788
   },
   "recent_change": {
-    "change_cfs": -90.0,
-    "change_pct": -1.0575793184488838
+    "change_cfs": 80.0,
+    "change_pct": 0.9900990099009901
   },
-  "summary": "Normal conditions (avg: 11575 cfs, trend: decreasing), 198 anomalies detected",
-  "analysis_date": "2026-12-04 13:08:34",
+  "summary": "Normal conditions (avg: 11510 cfs, trend: decreasing), 194 anomalies detected",
+  "analysis_date": "2026-12-04 23:00:44",
   "sites_analyzed": [
     "01646500",
     "01491000"
