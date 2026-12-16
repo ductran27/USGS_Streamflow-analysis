@@ -1,57 +1,22 @@
 {
-  "mean_flow": 7586.519611505417,
+  "mean_flow": 7639.815367400224,
   "median_flow": 9310.0,
-  "std_flow": 4538.920141079847,
+  "std_flow": 4595.304762335287,
   "min_flow": 74.8,
-  "max_flow": 15200.0,
-  "total_records": 2677,
+  "max_flow": 15600.0,
+  "total_records": 2681,
   "percentile_25": 7330.0,
   "percentile_75": 11100.0,
   "percentile_90": 11900.0,
   "trend": {
-    "slope": -0.0012071242063294587,
-    "direction": "decreasing",
-    "r_squared": 0.002139172398647663,
-    "p_value": 0.016702716907551603
+    "slope": -0.0007920436303405989,
+    "direction": "stable",
+    "r_squared": 0.0009011833432952293,
+    "p_value": 0.12018503354182998
   },
-  "trend_slope": -0.0012071242063294587,
-  "trend_direction": "decreasing",
+  "trend_slope": -0.0007920436303405989,
+  "trend_direction": "stable",
   "anomalies": [
-    {
-      "dateTime": "2026-12-09 09:30:00",
-      "discharge_cfs": 355.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
-    },
-    {
-      "dateTime": "2026-12-09 09:45:00",
-      "discharge_cfs": 351.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
-    },
-    {
-      "dateTime": "2026-12-09 10:00:00",
-      "discharge_cfs": 349.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
-    },
-    {
-      "dateTime": "2026-12-09 10:15:00",
-      "discharge_cfs": 348.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
-    },
-    {
-      "dateTime": "2026-12-09 10:30:00",
-      "discharge_cfs": 344.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
-    },
-    {
-      "dateTime": "2026-12-09 10:45:00",
-      "discharge_cfs": 344.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
-    },
-    {
-      "dateTime": "2026-12-09 11:00:00",
-      "discharge_cfs": 344.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
-    },
     {
       "dateTime": "2026-12-09 11:15:00",
       "discharge_cfs": 339.0,
@@ -3356,20 +3321,60 @@
       "dateTime": "2026-12-16 08:15:00",
       "discharge_cfs": 143.0,
       "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-16 08:30:00",
+      "discharge_cfs": 146.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-16 08:45:00",
+      "discharge_cfs": 146.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-16 09:00:00",
+      "discharge_cfs": 147.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-16 09:15:00",
+      "discharge_cfs": 150.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-16 09:30:00",
+      "discharge_cfs": 151.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-16 09:45:00",
+      "discharge_cfs": 154.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-16 10:00:00",
+      "discharge_cfs": 156.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-16 10:15:00",
+      "discharge_cfs": 157.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
     }
   ],
-  "anomaly_count": 668,
+  "anomaly_count": 669,
   "flow_status": {
     "status": "High Flow",
-    "latest_flow": 15100.0,
-    "percentile": 99.96264475158759
+    "latest_flow": 15600.0,
+    "percentile": 100.0
   },
   "recent_change": {
     "change_cfs": 400.0,
-    "change_pct": 2.7210884353741496
+    "change_pct": 2.631578947368421
   },
-  "summary": "High Flow conditions (avg: 7587 cfs, trend: decreasing), 668 anomalies detected",
-  "analysis_date": "2026-12-16 09:26:26",
+  "summary": "High Flow conditions (avg: 7640 cfs, trend: stable), 669 anomalies detected",
+  "analysis_date": "2026-12-16 11:14:03",
   "sites_analyzed": [
     "01646500",
     "01491000"
