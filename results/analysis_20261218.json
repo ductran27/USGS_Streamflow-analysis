@@ -1,20 +1,20 @@
 {
-  "mean_flow": 8466.616735151289,
+  "mean_flow": 8617.648971962617,
   "median_flow": 9310.0,
-  "std_flow": 5522.509470475458,
+  "std_flow": 5721.352987204183,
   "min_flow": 74.8,
-  "max_flow": 20100.0,
-  "total_records": 2677,
+  "max_flow": 20600.0,
+  "total_records": 2675,
   "percentile_25": 7330.0,
   "percentile_75": 11700.0,
-  "percentile_90": 15200.0,
+  "percentile_90": 15400.0,
   "trend": {
-    "slope": 0.008627098826242739,
+    "slope": 0.010353679306241264,
     "direction": "increasing",
-    "r_squared": 0.07402065688430323,
-    "p_value": 1.2044576054385315e-46
+    "r_squared": 0.09920824578003247,
+    "p_value": 1.1070762802921657e-62
   },
-  "trend_slope": 0.008627098826242739,
+  "trend_slope": 0.010353679306241264,
   "trend_direction": "increasing",
   "anomalies": [
     {
@@ -383,89 +383,244 @@
       "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 00:15:00",
-      "discharge_cfs": 132.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-17 23:55:00",
+      "discharge_cfs": 20100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 00:30:00",
-      "discharge_cfs": 132.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:00:00",
+      "discharge_cfs": 20100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 00:45:00",
-      "discharge_cfs": 132.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:05:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 01:00:00",
-      "discharge_cfs": 132.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:10:00",
+      "discharge_cfs": 20100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 01:15:00",
-      "discharge_cfs": 130.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:15:00",
+      "discharge_cfs": 20100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 01:30:00",
-      "discharge_cfs": 130.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:20:00",
+      "discharge_cfs": 20100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 01:45:00",
-      "discharge_cfs": 130.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:25:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 02:00:00",
-      "discharge_cfs": 130.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:30:00",
+      "discharge_cfs": 20100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 02:15:00",
-      "discharge_cfs": 130.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:35:00",
+      "discharge_cfs": 20100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 02:30:00",
-      "discharge_cfs": 130.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:40:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 02:45:00",
-      "discharge_cfs": 129.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:45:00",
+      "discharge_cfs": 20100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 03:00:00",
-      "discharge_cfs": 129.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:50:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 03:15:00",
-      "discharge_cfs": 129.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 00:55:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 03:30:00",
-      "discharge_cfs": 128.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 01:00:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 03:45:00",
-      "discharge_cfs": 129.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 01:05:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 04:00:00",
-      "discharge_cfs": 128.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 01:10:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
-      "dateTime": "2026-12-11 04:15:00",
-      "discharge_cfs": 128.0,
-      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+      "dateTime": "2026-12-18 01:15:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 01:20:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 01:25:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 01:30:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 01:35:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 01:40:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 01:45:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 01:50:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 01:55:00",
+      "discharge_cfs": 20200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:00:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:05:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:10:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:15:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:20:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:25:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:30:00",
+      "discharge_cfs": 20300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:35:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:40:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:45:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:50:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 02:55:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:00:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:05:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:10:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:15:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:20:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:25:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:30:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:35:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:40:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:45:00",
+      "discharge_cfs": 20400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-18 03:50:00",
+      "discharge_cfs": 20600.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     },
     {
       "dateTime": "2026-12-11 04:30:00",
@@ -3726,20 +3881,100 @@
       "dateTime": "2026-12-17 23:15:00",
       "discharge_cfs": 268.0,
       "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-17 23:30:00",
+      "discharge_cfs": 268.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-17 23:45:00",
+      "discharge_cfs": 266.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 00:00:00",
+      "discharge_cfs": 266.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 00:15:00",
+      "discharge_cfs": 265.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 00:30:00",
+      "discharge_cfs": 263.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 00:45:00",
+      "discharge_cfs": 263.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 01:00:00",
+      "discharge_cfs": 263.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 01:15:00",
+      "discharge_cfs": 262.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 01:30:00",
+      "discharge_cfs": 262.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 01:45:00",
+      "discharge_cfs": 261.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 02:00:00",
+      "discharge_cfs": 261.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 02:15:00",
+      "discharge_cfs": 259.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 02:30:00",
+      "discharge_cfs": 258.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 02:45:00",
+      "discharge_cfs": 258.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 03:00:00",
+      "discharge_cfs": 256.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
+    },
+    {
+      "dateTime": "2026-12-18 03:15:00",
+      "discharge_cfs": 255.0,
+      "site_name": "CHOPTANK RIVER NEAR GREENSBORO, MD"
     }
   ],
-  "anomaly_count": 742,
+  "anomaly_count": 789,
   "flow_status": {
     "status": "High Flow",
-    "latest_flow": 20100.0,
+    "latest_flow": 20600.0,
     "percentile": 100.0
   },
   "recent_change": {
-    "change_cfs": 400.0,
-    "change_pct": 2.030456852791878
+    "change_cfs": 300.0,
+    "change_pct": 1.477832512315271
   },
-  "summary": "High Flow conditions (avg: 8467 cfs, trend: increasing), 742 anomalies detected",
-  "analysis_date": "2026-12-18 00:13:30",
+  "summary": "High Flow conditions (avg: 8618 cfs, trend: increasing), 789 anomalies detected",
+  "analysis_date": "2026-12-18 04:17:43",
   "sites_analyzed": [
     "01646500",
     "01491000"
