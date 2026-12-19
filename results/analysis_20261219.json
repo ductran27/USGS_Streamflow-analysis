@@ -1,34 +1,34 @@
 {
-  "mean_flow": 9581.602387168967,
+  "mean_flow": 9890.598657217457,
   "median_flow": 9410.0,
-  "std_flow": 6717.5891617089255,
+  "std_flow": 6901.2716910524605,
   "min_flow": 74.8,
   "max_flow": 20700.0,
   "total_records": 2681,
   "percentile_25": 7330.0,
-  "percentile_75": 15000.0,
+  "percentile_75": 15400.0,
   "percentile_90": 19700.0,
   "trend": {
-    "slope": 0.017717754243318184,
+    "slope": 0.01841047968834456,
     "direction": "increasing",
-    "r_squared": 0.21190460478171103,
-    "p_value": 9.806900125247405e-141
+    "r_squared": 0.21682525186432974,
+    "p_value": 2.202782976140606e-144
   },
-  "trend_slope": 0.017717754243318184,
+  "trend_slope": 0.01841047968834456,
   "trend_direction": "increasing",
   "anomalies": [],
   "anomaly_count": 0,
   "flow_status": {
     "status": "Above Normal",
-    "latest_flow": 18400.0,
-    "percentile": 85.11749347258485
+    "latest_flow": 16800.0,
+    "percentile": 79.59716523685192
   },
   "recent_change": {
     "change_cfs": -400.0,
-    "change_pct": -2.127659574468085
+    "change_pct": -2.3255813953488373
   },
-  "summary": "Above Normal conditions (avg: 9582 cfs, trend: increasing)",
-  "analysis_date": "2026-12-19 03:59:40",
+  "summary": "Above Normal conditions (avg: 9891 cfs, trend: increasing)",
+  "analysis_date": "2026-12-19 12:57:29",
   "sites_analyzed": [
     "01646500",
     "01491000"
