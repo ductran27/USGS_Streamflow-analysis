@@ -1,0 +1,36 @@
+{
+  "mean_flow": 11171.202538260546,
+  "median_flow": 13100.0,
+  "std_flow": 6999.683835524644,
+  "min_flow": 98.8,
+  "max_flow": 20700.0,
+  "total_records": 2679,
+  "percentile_25": 9410.0,
+  "percentile_75": 15800.0,
+  "percentile_90": 19700.0,
+  "trend": {
+    "slope": -0.010403031705378223,
+    "direction": "decreasing",
+    "r_squared": 0.06696511639936036,
+    "p_value": 3.028550304506289e-42
+  },
+  "trend_slope": -0.010403031705378223,
+  "trend_direction": "decreasing",
+  "anomalies": [],
+  "anomaly_count": 0,
+  "flow_status": {
+    "status": "Normal",
+    "latest_flow": 9410.0,
+    "percentile": 25.755879059350505
+  },
+  "recent_change": {
+    "change_cfs": -90.0,
+    "change_pct": -0.9473684210526316
+  },
+  "summary": "Normal conditions (avg: 11171 cfs, trend: decreasing)",
+  "analysis_date": "2026-12-23 05:03:12",
+  "sites_analyzed": [
+    "01646500",
+    "01491000"
+  ]
+}
