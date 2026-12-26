@@ -1,20 +1,20 @@
 {
-  "mean_flow": 11475.213093901983,
+  "mean_flow": 13554.733134105343,
   "median_flow": 10300.0,
-  "std_flow": 10578.122638665418,
+  "std_flow": 15144.83695401715,
   "min_flow": 98.8,
-  "max_flow": 58100.0,
-  "total_records": 2673,
-  "percentile_25": 1020.0,
+  "max_flow": 68100.0,
+  "total_records": 2677,
+  "percentile_25": 1050.0,
   "percentile_75": 14000.0,
-  "percentile_90": 18660.000000000036,
+  "percentile_90": 33000.0,
   "trend": {
-    "slope": 0.016055505213648853,
+    "slope": 0.037354845847491464,
     "direction": "increasing",
-    "r_squared": 0.06977102355465427,
-    "p_value": 6.551607343665554e-44
+    "r_squared": 0.18492795307031606,
+    "p_value": 6.007213511505771e-121
   },
-  "trend_slope": 0.016055505213648853,
+  "trend_slope": 0.037354845847491464,
   "trend_direction": "increasing",
   "anomalies": [
     {
@@ -751,20 +751,600 @@
       "dateTime": "2026-12-26 03:50:00",
       "discharge_cfs": 58100.0,
       "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 03:55:00",
+      "discharge_cfs": 58100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:00:00",
+      "discharge_cfs": 58200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:05:00",
+      "discharge_cfs": 58400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:10:00",
+      "discharge_cfs": 58600.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:15:00",
+      "discharge_cfs": 58800.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:20:00",
+      "discharge_cfs": 59000.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:25:00",
+      "discharge_cfs": 59200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:30:00",
+      "discharge_cfs": 59400.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:35:00",
+      "discharge_cfs": 59600.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:40:00",
+      "discharge_cfs": 59600.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:45:00",
+      "discharge_cfs": 59800.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:50:00",
+      "discharge_cfs": 60000.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 04:55:00",
+      "discharge_cfs": 60200.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:00:00",
+      "discharge_cfs": 60600.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:05:00",
+      "discharge_cfs": 60800.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:10:00",
+      "discharge_cfs": 60800.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:15:00",
+      "discharge_cfs": 60900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:20:00",
+      "discharge_cfs": 61100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:25:00",
+      "discharge_cfs": 61100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:30:00",
+      "discharge_cfs": 61300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:35:00",
+      "discharge_cfs": 61300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:40:00",
+      "discharge_cfs": 62100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:45:00",
+      "discharge_cfs": 61900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:50:00",
+      "discharge_cfs": 62100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 05:55:00",
+      "discharge_cfs": 62100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:00:00",
+      "discharge_cfs": 62300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:05:00",
+      "discharge_cfs": 62700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:10:00",
+      "discharge_cfs": 62700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:15:00",
+      "discharge_cfs": 62700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:20:00",
+      "discharge_cfs": 62700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:25:00",
+      "discharge_cfs": 62900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:30:00",
+      "discharge_cfs": 63100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:35:00",
+      "discharge_cfs": 63300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:40:00",
+      "discharge_cfs": 63300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:45:00",
+      "discharge_cfs": 63500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:50:00",
+      "discharge_cfs": 63700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 06:55:00",
+      "discharge_cfs": 63700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:00:00",
+      "discharge_cfs": 63900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:05:00",
+      "discharge_cfs": 63900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:10:00",
+      "discharge_cfs": 64300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:15:00",
+      "discharge_cfs": 64300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:20:00",
+      "discharge_cfs": 64300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:25:00",
+      "discharge_cfs": 64300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:30:00",
+      "discharge_cfs": 64500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:35:00",
+      "discharge_cfs": 64500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:40:00",
+      "discharge_cfs": 64900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:45:00",
+      "discharge_cfs": 64500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 07:50:00",
+      "discharge_cfs": 64900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:15:00",
+      "discharge_cfs": 65100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:20:00",
+      "discharge_cfs": 65300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:25:00",
+      "discharge_cfs": 65300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:30:00",
+      "discharge_cfs": 65500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:35:00",
+      "discharge_cfs": 65300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:40:00",
+      "discharge_cfs": 65500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:45:00",
+      "discharge_cfs": 65700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:50:00",
+      "discharge_cfs": 65500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 08:55:00",
+      "discharge_cfs": 65700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:00:00",
+      "discharge_cfs": 65900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:05:00",
+      "discharge_cfs": 65700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:10:00",
+      "discharge_cfs": 65900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:15:00",
+      "discharge_cfs": 65900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:20:00",
+      "discharge_cfs": 66100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:25:00",
+      "discharge_cfs": 66100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:30:00",
+      "discharge_cfs": 66300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:35:00",
+      "discharge_cfs": 66300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:40:00",
+      "discharge_cfs": 66500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:45:00",
+      "discharge_cfs": 66300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:50:00",
+      "discharge_cfs": 66900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 09:55:00",
+      "discharge_cfs": 66500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:00:00",
+      "discharge_cfs": 66700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:05:00",
+      "discharge_cfs": 66700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:10:00",
+      "discharge_cfs": 66900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:15:00",
+      "discharge_cfs": 66500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:20:00",
+      "discharge_cfs": 66900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:25:00",
+      "discharge_cfs": 66900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:30:00",
+      "discharge_cfs": 66900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:35:00",
+      "discharge_cfs": 66900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:40:00",
+      "discharge_cfs": 67100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:45:00",
+      "discharge_cfs": 67100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:50:00",
+      "discharge_cfs": 67100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 10:55:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:00:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:05:00",
+      "discharge_cfs": 67100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:10:00",
+      "discharge_cfs": 67100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:15:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:20:00",
+      "discharge_cfs": 67100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:25:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:30:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:35:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:40:00",
+      "discharge_cfs": 67500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:45:00",
+      "discharge_cfs": 67500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:50:00",
+      "discharge_cfs": 67500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 11:55:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:00:00",
+      "discharge_cfs": 67500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:05:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:10:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:15:00",
+      "discharge_cfs": 67500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:20:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:25:00",
+      "discharge_cfs": 67300.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:30:00",
+      "discharge_cfs": 67500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:35:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:40:00",
+      "discharge_cfs": 67500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:45:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:50:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 12:55:00",
+      "discharge_cfs": 67900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:00:00",
+      "discharge_cfs": 67500.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:05:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:10:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:15:00",
+      "discharge_cfs": 67900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:20:00",
+      "discharge_cfs": 67900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:25:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:30:00",
+      "discharge_cfs": 67900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:35:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:40:00",
+      "discharge_cfs": 68100.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:45:00",
+      "discharge_cfs": 67700.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
+    },
+    {
+      "dateTime": "2026-12-26 13:50:00",
+      "discharge_cfs": 67900.0,
+      "site_name": "POTOMAC RIVER NEAR WASH, DC LITTLE FALLS PUMP STA"
     }
   ],
-  "anomaly_count": 147,
+  "anomaly_count": 263,
   "flow_status": {
-    "status": "Normal",
-    "latest_flow": 1020.0,
-    "percentile": 25.102880658436217
+    "status": "High Flow",
+    "latest_flow": 67900.0,
+    "percentile": 99.96264475158759
   },
   "recent_change": {
-    "change_cfs": -53680.0,
-    "change_pct": -98.13528336380256
+    "change_cfs": 400.0,
+    "change_pct": 0.5925925925925926
   },
-  "summary": "Normal conditions (avg: 11475 cfs, trend: increasing), 147 anomalies detected",
-  "analysis_date": "2026-12-26 04:44:55",
+  "summary": "High Flow conditions (avg: 13555 cfs, trend: increasing), 263 anomalies detected",
+  "analysis_date": "2026-12-26 13:58:18",
   "sites_analyzed": [
     "01646500",
     "01491000"
